@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <li class="nav-item" role="presentation">
+    <button class="nav-link" id="salary_tab_5" 
+            data-bs-toggle="tab" 
+            data-bs-target="#salary_tab_50" 
+            type="button" role="tab" 
+            aria-controls="salary_tab_50" 
+            aria-selected="false">
+        TAX YEAR CALCULATOR
+    </button>
+</li>
+
+
+<div class="tab-pane fade" id="salary_tab_50" role="tabpanel" aria-labelledby="salary_tab_5">
+    <div class="about-inner" style="background: #f5f5f5; padding: 30px;">
+        <input type="text" placeholder="Monthly Income" min="0" oninput="salary_tax_check_5(this.value)" style="background: white; height: 50px" class="form-control">
+        <br><br>
+        <div class="row">
+            <div class="col-lg-6">
+                <div class="row" style="border-bottom:solid 2px black">
+                    <div class="col-lg-4" style="border-right:solid 2px black">
+                        <b>Monthly Salary</b><br><br>
+                        <h4 id="monthly_salary_5">0</h4>
+                    </div>
+                    <div class="col-lg-4" style="border-right:solid 2px black">
+                        <b>Monthly Tax</b><br><br>
+                        <h4 id="monthly_tax_5">0</h4>
+                    </div>
+                    <div class="col-lg-4">
+                        <b>Salary After Tax</b><br><br>
+                        <h4 id="monthly_salary_tax_5">0</h4>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-lg-4" style="border-right:solid 2px black">
+                        <b>Yearly Salary</b><br><br>
+                        <h4 id="yearly_salary_5">0</h4>
+                    </div>
+                    <div class="col-lg-4" style="border-right:solid 2px black">
+                        <b>Yearly Tax</b><br><br>
+                        <h4 id="yearly_tax_5">0</h4>
+                    </div>
+                    <div class="col-lg-4">
+                        <b>Salary After Tax</b><br><br>
+                        <h4 id="yearly_salary_tax_5">0</h4>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <table class="table table-bordered">
+                    <tr><td>Upto Rs.600,000</td><td>0</td></tr>
+                    <tr><td>Rs.600,001 to Rs.1,200,000</td><td>1% of amount exceeding 600,000</td></tr>
+                    <tr><td>Rs.1,200,001 to Rs.2,200,000</td><td>6,000 + 11% of amount exceeding 1,200,000</td></tr>
+                    <tr><td>Rs.2,200,001 to Rs.3,200,000</td><td>116,000 + 23% of amount exceeding 2,200,000</td></tr>
+                    <tr><td>Rs.3,200,001 to Rs.4,100,000</td><td>346,000 + 30% of amount exceeding 3,200,000</td></tr>
+                    <tr><td>Exceeding Rs.4,100,000</td><td>616,000 + 35% of amount exceeding 4,100,000</td></tr>
+                </table>
+            </div>
+        </div>
+    </div>
+</div>
+    
+</body>
+<script src="app.js"></script>
+</html>
+
+
+

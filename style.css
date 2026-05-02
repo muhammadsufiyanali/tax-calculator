@@ -1,0 +1,156 @@
+/* ===============================
+   NO SCROLL COMPACT TAX UI
+   =============================== */
+
+html,body{
+    margin:0;
+    padding:0;
+    height:100%;
+    overflow:hidden;   /* Scroll band */
+}
+
+body{
+    background: linear-gradient(135deg,#eef2f7,#dbeafe);
+    font-family: Arial, Helvetica, sans-serif;
+    padding:12px;
+    box-sizing:border-box;
+}
+
+/* Tab Button */
+.nav-item{
+    list-style:none;
+    text-align:center;
+    margin-bottom:10px;
+}
+
+.nav-link{
+    background:#fff !important;
+    color:#0d6efd !important;
+    border:none !important;
+    padding:10px 22px !important;
+    border-radius:10px !important;
+    font-size:15px;
+    font-weight:700;
+    box-shadow:0 4px 12px rgba(0,0,0,.08);
+}
+
+.nav-link.active,
+.nav-link:hover{
+    background:#0d6efd !important;
+    color:#fff !important;
+}
+
+/* Main Box */
+.about-inner{
+    background:#fff !important;
+    padding:18px !important;
+    border-radius:16px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    height:calc(100vh - 70px);
+    overflow:hidden;
+}
+
+/* Input */
+.form-control{
+    height:44px !important;
+    border-radius:10px !important;
+    font-size:15px;
+    padding-left:14px;
+    margin-bottom:10px;
+}
+
+/* Remove BR spacing */
+br{
+    display:none;
+}
+
+/* Rows spacing */
+.row{
+    margin:0 !important;
+}
+
+/* Cards */
+.col-lg-4,
+.col-lg-6{
+    padding:6px !important;
+}
+
+.col-lg-4 b{
+    display:block;
+    font-size:12px;
+    color:#666;
+    margin-bottom:6px;
+    font-weight:600;
+}
+
+.col-lg-4 h4{
+    margin:0;
+    background:#f8f9fa;
+    border-radius:10px;
+    padding:10px 6px;
+    font-size:18px;
+    font-weight:700;
+    text-align:center;
+    box-shadow:0 3px 8px rgba(0,0,0,.04);
+}
+
+/* Remove inline borders */
+.row[style*="border-bottom"]{
+    border-bottom:none !important;
+}
+
+div[style*="border-right"]{
+    border-right:none !important;
+}
+
+/* Table */
+.table{
+    margin:0;
+    font-size:12px;
+    border-radius:12px;
+    overflow:hidden;
+}
+.form-control{
+    width: 1600px;
+    height: 100px;
+    margin-top: 8px;
+    border-radius: 5px;
+    border: 2px solid #605f5f;
+    outline: none;
+    transition: border-color 0.3s;
+    box-sizing: border-box;
+}
+input:focus {
+    border-color: #007bff; 
+}
+
+.table td{
+    padding:8px !important;
+    vertical-align:middle;
+}
+
+.table tr:first-child{
+    background:#0d6efd;
+    color:#fff;
+    font-weight:700;
+}
+
+.table tr:nth-child(odd):not(:first-child){
+    background:#f8f9fa;
+}
+
+/* Mobile */
+@media(max-width:991px){
+
+    html,body{
+        overflow:auto;
+    }
+
+    .about-inner{
+        height:auto;
+    }
+
+    .nav-link{
+        width:100%;
+    }
+}
